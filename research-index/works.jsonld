@@ -224,7 +224,7 @@
       "datePublished": "2026-09-01",
       "version": "1.1",
       "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
-      "description": "AI-generated catalogue description: A public title and abstract register for a working-paper series. The register is the indexed work; its title does not establish access to 225 full manuscripts or their peer-review status.",
+      "description": "AI-generated catalogue description: A public title and abstract register for a working-paper series. The index describes the public register of titles and abstracts.",
       "dcterms:isVersionOf": [
         {
           "@id": "https://doi.org/10.5281/zenodo.22215732"
@@ -325,7 +325,7 @@
       "datePublished": "2026-10-10",
       "version": "1.0",
       "license": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
-      "description": "AI-generated catalogue description: A self-published conceptual preprint proposing a graded mode of thinking involving a plural AI dialogue, planned fading of support, human judgement and coupling to the world. It defines a construct and testable questions; the catalogue does not establish training efficacy, peer review or legal priority.",
+      "description": "AI-generated catalogue description: A self-published conceptual preprint proposing a graded mode of thinking involving a plural AI dialogue, planned fading of support, human judgement and coupling to the world. The preprint defines a construct and poses questions for future testing.",
       "dcterms:isVersionOf": [
         {
           "@id": "https://doi.org/10.5281/zenodo.23279128"

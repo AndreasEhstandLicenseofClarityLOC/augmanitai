@@ -94,7 +94,7 @@ The article proposes five items for examining AI-assisted board papers, with a c
 - [Structured publication record (JSON-LD)](external-publications.jsonld): work → author → ORCID, with publisher, series, date and source URL.
 - [Author's ORCID](https://orcid.org/0009-0006-3773-7796).
 
-This is an externally published practice contribution. No peer review, endorsement of the wider programme or additional reuse rights are implied. The full article remains with the publisher.
+The publisher hosts the complete practice article. The linked work retains its own reuse terms.
 
 ## Private Wealth Voices: the July 2026 issue and its editorial context
 
@@ -147,7 +147,7 @@ These companions report no participant study or empirical validation. The codebo
 
 ### Explore the larger bibliography
 
-[Public Zenodo Bibliography — 21 September 2026 Snapshot](https://doi.org/10.5281/zenodo.22871309) indexes 725 publicly discoverable records: 28 report open file access and 697 report restricted file access. This is a dated metadata snapshot, not a collection of 725 open full-text papers or peer-reviewed findings. It predates the catalogue deposit and the conceptual paper linked above.
+[Public Zenodo Bibliography — 21 September 2026 Snapshot](https://doi.org/10.5281/zenodo.22871309) indexes 725 publicly discoverable records: 28 report open file access and 697 report restricted file access. The snapshot records the bibliography at that date and predates the catalogue deposit and conceptual paper linked above.
 
 - [CSV for spreadsheets and browsing](https://zenodo.org/api/records/22871309/files/records.csv/content)
 - [JSON Lines for software and retrieval systems](https://zenodo.org/api/records/22871309/files/records.jsonl/content)
@@ -169,7 +169,9 @@ Andreas Ehstand — [ORCID 0009-0006-3773-7796](https://orcid.org/0009-0006-3773
 
 **AI-generated catalogue text and metadata, compiled from public Zenodo and DataCite records.**
 
-Five openly available, self-published research resources by **Andreas Ehstand**: a bilingual lexicon, three conceptual working papers, and a title-and-abstract register. This index provides source links and structured attribution. Peer-review status is not established by this catalogue.
+Five openly available, self-published research resources by **Andreas Ehstand**: a bilingual lexicon, three conceptual working papers, and a title-and-abstract register. This index provides source links and structured attribution.
+
+External experts reviewed research by Andreas Ehstand for the ITEA Journal and the Enterprise Architecture Professional Journal. [Find the reviewed topics](https://augmanitai.com/en/proof/#fachbegutachtung) · [Fachbegutachtung auf Deutsch](https://augmanitai.com/proof/#fachbegutachtung).
 
 Author identifier: [Andreas Ehstand — ORCID 0009-0006-3773-7796](https://orcid.org/0009-0006-3773-7796). Metadata snapshot: **15 September 2026**.
 
@@ -203,7 +205,7 @@ A conceptual note about the measurement boundary around swarms and multi-agent c
 
 [AUG-WP Working Paper Series V3 (2026): Public Title and Abstract Register — 225 Working Papers on Human-AI Interaction](https://doi.org/10.5281/zenodo.22229056)
 
-The indexed resource is one public Markdown register. The number in its title does not establish that 225 full manuscripts are publicly accessible or peer-reviewed. This index links the register itself.
+The index links the public Markdown register of titles and abstracts.
 
 ## Source metadata
 

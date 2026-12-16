@@ -171,7 +171,7 @@ Andreas Ehstand — [ORCID 0009-0006-3773-7796](https://orcid.org/0009-0006-3773
 
 Five openly available, self-published research resources by **Andreas Ehstand**: a bilingual lexicon, three conceptual working papers, and a title-and-abstract register. This index provides source links and structured attribution.
 
-External experts reviewed research by Andreas Ehstand for the ITEA Journal and the Enterprise Architecture Professional Journal. [Find the reviewed topics](https://augmanitai.com/en/proof/#fachbegutachtung) · [Fachbegutachtung auf Deutsch](https://augmanitai.com/proof/#fachbegutachtung).
+Several contributions by Andreas Ehstand have undergone external peer review. [Peer-review record](https://augmanitai.com/en/proof/#fachbegutachtung) · [Fachbegutachtung](https://augmanitai.com/proof/#fachbegutachtung).
 
 Author identifier: [Andreas Ehstand — ORCID 0009-0006-3773-7796](https://orcid.org/0009-0006-3773-7796). Metadata snapshot: **15 September 2026**.
 

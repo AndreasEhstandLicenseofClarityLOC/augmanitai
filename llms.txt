@@ -73,3 +73,8 @@ A machine-readable CITATION.cff is in the repository root.
 ## Contact
 
 Via ORCID profile: https://orcid.org/0009-0006-3773-7796
+
+## Publication and council sources
+
+- [Private Wealth Voices, July and December 2026](https://augmanitai.com/en/#pwv-picks-2026) – one essay in two issues.
+- [AI Future Council and Zurich sessions](https://augmanitai.com/en/sources/ai-future-council-2026-11-24/#yuan) – institutional profile and programme.

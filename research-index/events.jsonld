@@ -37,9 +37,17 @@
         "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/events.jsonld#source-note"
       },
       "description": "Prestel & Partner held its Family Office Forum in Zurich on 10 and 11 November 2026. The programme lists Andreas Ehstand as a speaker on 11 November.",
-      "subEvent": {
-        "@id": "https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/events.jsonld#ehstand-talk"
-      }
+      "subEvent": [
+        {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/events.jsonld#ehstand-talk"
+        },
+        {
+          "@id": "https://augmanitai.com/zuerich-2026/#yuan-panel"
+        }
+      ],
+      "sameAs": [
+        "https://augmanitai.com/#family-office-forum-zurich-2026"
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -60,7 +68,7 @@
       "@type": "Event",
       "@id": "https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/events.jsonld#ehstand-talk",
       "name": "The Execution Advantage: Making AI Work for Your Family Office",
-      "startDate": "2026-11-11",
+      "startDate": "2026-11-11T11:40:00+01:00",
       "url": "https://prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11",
       "performer": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
@@ -76,7 +84,46 @@
           "@type": "WebPage",
           "url": "https://augmanitai.com/en/decision/#stage-plan-or-promise"
         }
+      ],
+      "sameAs": [
+        "https://augmanitai.com/zuerich-2026/#session"
       ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://augmanitai.com/zuerich-2026/#yuan-panel",
+      "name": "AI Humanoids and Hybrids: What is the Next Step in Human Robotics Evolution?",
+      "startDate": "2026-11-11T11:10:00+01:00",
+      "performer": {
+        "@id": "https://www.linkedin.com/in/katrin-j-yuan/"
+      },
+      "subjectOf": {
+        "@id": "https://www.prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11"
+      },
+      "superEvent": {
+        "@id": "https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/events.jsonld#zurich-2026"
+      },
+      "url": "https://augmanitai.com/zuerich-2026/#yuan-panel",
+      "location": {
+        "@type": "Place",
+        "name": "Garden Salon 1, The Dolder Grand",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Zürich",
+          "addressCountry": "CH"
+        }
+      },
+      "organizer": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled"
+    },
+    {
+      "@id": "https://www.linkedin.com/in/katrin-j-yuan/",
+      "@type": "Person",
+      "name": "Katrin J. Yuan",
+      "sameAs": "https://augmanitai.com/#katrin-j-yuan"
     }
   ]
 }

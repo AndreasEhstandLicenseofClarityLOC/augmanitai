@@ -9,7 +9,16 @@
       "sameAs": [
         "https://www.linkedin.com/in/andreas-ehstand/",
         "https://github.com/AndreasEhstandLicenseofClarityLOC",
-        "https://huggingface.co/AndreasEhstand"
+        "https://huggingface.co/AndreasEhstand",
+        "https://augmanitai.com/#andreas-ehstand"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-02"
+        }
+      ],
+      "mainEntityOfPage": [
+        "https://augmanitai.com/autor/"
       ]
     },
     {
@@ -121,12 +130,21 @@
         }
       ],
       "description": "AI-generated metadata checked against the publicly visible publisher page on 21 September 2026. The displayed article date is 15 September 2026. This record links the author's ORCID identity to the work; it is not a publisher-supplied ORCID assertion. Publication does not imply peer review, validation, membership or publisher endorsement of the author's wider programme. No article text or images are reproduced or relicensed. The Private Wealth Voices records are an AI-generated, source-checked bibliographic transcription by the author’s catalogue, not publisher-issued metadata. Fragment identifiers in this file are local catalogue identifiers, not DOIs or external authority identifiers. The foreword discusses three separate contributions; this does not assert coauthorship, collaboration, or personal endorsement. Month precision is retained because no exact publication day was independently confirmed. Printed pages for the Ehstand essay are 10–17 in V5. Public profile sources checked on 21 September 2026 support person disambiguation; their inclusion does not imply a relationship between Ehstand and the named firms. The two business-wissen.de articles were checked on 2 October 2026; the ORCID link is author-maintained attribution, not a publisher-supplied assertion. The five articles published from 21 October through 4 November 2026 were checked against the publishers’ public pages on 5 November 2026.",
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-12-26",
       "citation": [
         "https://ceritypartners.com/team/pierre-dupont/",
         "https://www.prestelandpartner.com/family-office-forum-new-york.html",
         "https://www.prestelandpartner.com/aboutus.html",
-        "https://www.prestelandpartner.com/familyofficeforumlondon.html"
+        "https://www.prestelandpartner.com/familyofficeforumlondon.html",
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-04"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-32"
+        }
       ],
       "encoding": {
         "@type": "MediaObject",
@@ -140,7 +158,10 @@
       "@type": "Organization",
       "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner",
       "name": "Prestel & Partner",
-      "url": "https://prestelandpartner.com/"
+      "url": "https://prestelandpartner.com/",
+      "sameAs": [
+        "https://augmanitai.com/#prestel-and-partner"
+      ]
     },
     {
       "@type": "Periodical",
@@ -150,7 +171,18 @@
       "publisher": {
         "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "sameAs": [
+        "https://augmanitai.com/#pwv"
+      ],
+      "hasPart": [
+        {
+          "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pwv-july-2026"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12"
+        }
+      ]
     },
     {
       "@type": "PublicationIssue",
@@ -185,7 +217,10 @@
       "citation": {
         "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pwv-july-2026-source-pdf"
       },
-      "description": "July 2026 issue. Article relationships and printed page numbers were transcribed from the 24-page V5 single-page edition. The publisher access page may require registration; the linked announcement independently confirms the Ehstand contribution."
+      "description": "July 2026 issue. Article relationships and printed page numbers were transcribed from the 24-page V5 single-page edition. The publisher access page may require registration; the linked announcement independently confirms the Ehstand contribution.",
+      "sameAs": [
+        "https://augmanitai.com/#pwv-2026-07"
+      ]
     },
     {
       "@type": "Person",
@@ -200,11 +235,15 @@
           "@type": "WebPage",
           "url": "https://www.prestelandpartner.com/family-office-forum-new-york.html",
           "name": "Prestel & Partner New York speaker biography — Pierre duPont"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-40"
         }
       ],
       "url": "https://ceritypartners.com/team/pierre-dupont/",
       "sameAs": [
-        "https://ceritypartners.com/team/pierre-dupont/"
+        "https://ceritypartners.com/team/pierre-dupont/",
+        "https://augmanitai.com/#pwv-2026-07-pierre-dupont"
       ]
     },
     {
@@ -227,7 +266,10 @@
         "@type": "WebPage",
         "url": "https://www.prestelandpartner.com/aboutus.html",
         "name": "Prestel & Partner team page — Ben McNamara"
-      }
+      },
+      "sameAs": [
+        "https://augmanitai.com/#pwv-2026-07-ben-mcnamara"
+      ]
     },
     {
       "@type": "Article",
@@ -338,7 +380,10 @@
         "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
       },
       "datePublished": "2026-07",
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "sameAs": [
+        "https://augmanitai.com/#pwv-juli-2026"
+      ]
     },
     {
       "@type": "Article",
@@ -572,6 +617,369 @@
         "@id": "https://orcid.org/0009-0006-3773-7796"
       },
       "articleSection": "Opinión"
+    },
+    {
+      "@type": "PublicationIssue",
+      "@id": "https://augmanitai.com/#pwv-2026-12",
+      "name": "The Heart of the Family Office · 2026 Editor’s Picks",
+      "datePublished": "2026-12",
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "isPartOf": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#private-wealth-voices"
+      },
+      "inLanguage": "en",
+      "hasPart": [
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-02"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-04"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-6"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-10"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-18"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-26"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-32"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-40"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-44"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-54"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-60"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-68"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-76"
+        }
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Family office"
+      },
+      "editor": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#ben-mcnamara"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-04",
+      "name": "From the Editor",
+      "author": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#ben-mcnamara"
+      },
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=4",
+      "pageStart": 4
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-02",
+      "name": "Contents",
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=2",
+      "pageStart": 2,
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "mentions": [
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-6"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-18"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-26"
+        },
+        {
+          "@id": "https://orcid.org/0009-0006-3773-7796"
+        },
+        {
+          "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pierre-dupont"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-44"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-54"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-60"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-68"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-6"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-10"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-18"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-26"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-32"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-40"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-44"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-54"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-60"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-68"
+        },
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-76"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-6",
+      "name": "Intuition",
+      "pageStart": 6,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=6",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-6"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-6",
+      "name": "Dr. Sanjay Tolani"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-10",
+      "name": "Back to the Future",
+      "pageStart": 10,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=10",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10",
+      "name": "Creedence Dengre"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-18",
+      "name": "The Business of Building Businesses",
+      "pageStart": 18,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=18",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-18"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-18",
+      "name": "Toot Shani"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-26",
+      "name": "Wealth in Transition",
+      "pageStart": 26,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=26",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-26"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-26",
+      "name": "Olivia Chowdry"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-32",
+      "name": "One Missing Piece of Legacy",
+      "pageStart": 32,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=32",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://orcid.org/0009-0006-3773-7796"
+      },
+      "pageEnd": 39,
+      "isBasedOn": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pwv-july-2026-ehstand"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Family office"
+      },
+      "genre": "Essay"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-40",
+      "name": "Lessons From 226 Years of Family Heritage",
+      "pageStart": 40,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=40",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pierre-dupont"
+      },
+      "genre": "Interview"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-44",
+      "name": "Embracing Synchronicity",
+      "pageStart": 44,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=44",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-44"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-44",
+      "name": "Caroline A Faulkner"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-54",
+      "name": "Finding My Voice",
+      "pageStart": 54,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=54",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-54"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-54",
+      "name": "Panney Wei"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-60",
+      "name": "The Difference Between Feeling Good and Doing Good",
+      "pageStart": 60,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=60",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-60"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-60",
+      "name": "Tariq Fancy"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-68",
+      "name": "The Digital Credit-Crunch",
+      "pageStart": 68,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=68",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-68"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-68",
+      "name": "Liz Verwilghen Stolzenbach"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://augmanitai.com/#pwv-2026-12-76",
+      "name": "Nation and State",
+      "pageStart": 76,
+      "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=76",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#pwv-2026-12"
+      },
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76"
+      },
+      "genre": "Interview"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76",
+      "name": "Sahil Nandwani"
     }
   ]
 }

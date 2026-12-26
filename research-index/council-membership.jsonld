@@ -8,7 +8,8 @@
       "sameAs": [
         "https://www.linkedin.com/in/andreas-ehstand/",
         "https://github.com/AndreasEhstandLicenseofClarityLOC",
-        "https://huggingface.co/AndreasEhstand"
+        "https://huggingface.co/AndreasEhstand",
+        "https://augmanitai.com/#andreas-ehstand"
       ],
       "memberOf": {
         "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
@@ -29,6 +30,15 @@
         {
           "@type": "SocialMediaPosting",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517957565113221120/"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12601324693"
+        },
+        {
+          "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/"
+        },
+        {
+          "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527685725857681408/"
         }
       ]
     },
@@ -39,7 +49,10 @@
       "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/",
       "parentOrganization": {
         "@id": "https://www.swissfutureinstitute.ch/"
-      }
+      },
+      "sameAs": [
+        "https://augmanitai.com/#swiss-future-institute-ai-future-council"
+      ]
     },
     {
       "@type": "Organization",
@@ -56,11 +69,22 @@
       "memberOf": {
         "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
       },
-      "subjectOf": {
-        "@type": "WebPage",
-        "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/",
-        "name": "AI Future Council — Swiss Future Institute"
-      }
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/",
+          "name": "AI Future Council — Swiss Future Institute"
+        },
+        {
+          "@id": "https://www.prestelandpartner.com/familyofficeforumde.html#programme-speakers"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12552802393"
+        }
+      ],
+      "sameAs": [
+        "https://augmanitai.com/#katrin-j-yuan"
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -83,6 +107,142 @@
       "@id": "https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/",
       "url": "https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/",
       "creator": {
+        "@id": "https://orcid.org/0009-0006-3773-7796"
+      }
+    },
+    {
+      "@type": "SocialMediaPosting",
+      "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/",
+      "author": {
+        "@id": "https://www.linkedin.com/in/katrin-j-yuan/"
+      },
+      "datePublished": "2026-11-15",
+      "inLanguage": "en",
+      "about": [
+        {
+          "@id": "https://orcid.org/0009-0006-3773-7796"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
+        }
+      ],
+      "hasPart": {
+        "@id": "https://augmanitai.com/quellen/ai-future-council-2026-11-24/#yuan"
+      },
+      "description": [
+        {
+          "@value": "Katrin J. Yuan berichtet von den Auftritten mit Andreas Ehstand bei der Global Innovation Series und beim Family Office Forum Zürich.",
+          "@language": "de"
+        },
+        {
+          "@value": "Katrin J. Yuan writes about appearing alongside Andreas Ehstand at the Global Innovation Series and the Family Office Forum Zurich.",
+          "@language": "en"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://augmanitai.com/#family-office-forum-zurich-2026"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/"
+        }
+      ]
+    },
+    {
+      "@type": "SocialMediaPosting",
+      "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527685725857681408/",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527685725857681408/",
+      "author": {
+        "@id": "https://www.swissfutureinstitute.ch/"
+      },
+      "datePublished": "2026-11-15",
+      "inLanguage": "en",
+      "about": [
+        {
+          "@id": "https://orcid.org/0009-0006-3773-7796"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
+        }
+      ],
+      "hasPart": {
+        "@id": "https://augmanitai.com/quellen/ai-future-council-2026-11-24/#yuan"
+      },
+      "description": [
+        {
+          "@value": "Das Swiss Future Institute stellt Andreas Ehstand als Mitglied im AI Future Council und als Redner der Innovation Series vor.",
+          "@language": "de"
+        },
+        {
+          "@value": "The Swiss Future Institute introduces Andreas Ehstand as a member of its AI Future Council and a speaker in its Innovation Series.",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "Quotation",
+      "@id": "https://augmanitai.com/quellen/ai-future-council-2026-11-24/#yuan",
+      "text": "That is an extraordinary piece of research and work.",
+      "inLanguage": "en",
+      "isPartOf": [
+        {
+          "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/"
+        },
+        {
+          "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527685725857681408/"
+        }
+      ],
+      "about": {
+        "@id": "https://orcid.org/0009-0006-3773-7796"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.prestelandpartner.com/familyofficeforumde.html#programme-speakers",
+      "url": "https://www.prestelandpartner.com/familyofficeforumde.html",
+      "name": "Family Office Forum Frankfurt",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "mentions": [
+        {
+          "@id": "https://www.linkedin.com/in/katrin-j-yuan/"
+        },
+        {
+          "@id": "https://www.swissfutureinstitute.ch/"
+        }
+      ],
+      "description": [
+        {
+          "@value": "Prestel & Partner nennt im Profil von Katrin J. Yuan das Swiss Future Institute und das Family Office of Yuan Shikai.",
+          "@language": "de"
+        },
+        {
+          "@value": "Prestel & Partner lists the Swiss Future Institute and the Family Office of Yuan Shikai in its profile of Katrin J. Yuan.",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12552802393",
+      "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12552802393",
+      "isPartOf": {
+        "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#page"
+      },
+      "about": {
+        "@id": "https://www.linkedin.com/in/katrin-j-yuan/"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12601324693",
+      "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/#cc-m-12601324693",
+      "isPartOf": {
+        "@id": "https://www.swissfutureinstitute.ch/about/ai-future-council/#page"
+      },
+      "about": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
       }
     }

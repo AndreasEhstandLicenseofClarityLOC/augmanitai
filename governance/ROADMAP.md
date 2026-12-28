@@ -41,7 +41,7 @@ AUGMANITAI aims to become the authoritative, interoperable, ISO-aligned terminol
 - [ ] Quarterly term proposal review cycle established
 - [ ] Translations: full ZH, HI, AR coverage for core 25 terms
 - [ ] Accessibility review of explorer HTML (WCAG 2.1 AA)
-- [ ] First independent citation of the deposit by an external author (peer-reviewed or not — observed, not pursued)
+- [ ] First independent citation of the deposit by an external author (observed, not pursued)
 
 ## v2.0 — Expansion (target: Q2 2027)
 

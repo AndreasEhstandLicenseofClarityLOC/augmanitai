@@ -11,7 +11,7 @@
 > SBOMs for **their own** AI system — not for AUGMANITAI.
 >
 > Descriptive linguistic research, not normative (§1). Longitudinal n=1
-> priority deposit, non-peer-reviewed per §11. ISO-inspired, not ISO-certified (§16). Restricted
+> priority deposit (§11). ISO-inspired, not ISO-certified (§16). Restricted
 > applications per §20. See `DISCLAIMER.md` in the repository root.
 
 ## What an SBOM is (briefly)

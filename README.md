@@ -23,7 +23,7 @@
 
 **Author:** Andreas Ehstand
 **Research programme concept DOI:** [10.5281/zenodo.20161494](https://doi.org/10.5281/zenodo.20161494)
-**Status:** Priority-establishing terminological deposit. The 1000-Term Compendium is the curated output of a **longitudinal n=1 observation** of daily human–LLM interaction over approximately nine months, published as a timestamped Zenodo record with Semantic Web format extensions, validation shapes, and reference infrastructure. This is **not** a peer-reviewed publication and does not target one; see [METHODOLOGY.md §2.0](METHODOLOGY.md#20-study-design-longitudinal-n1) and [§11](METHODOLOGY.md#11-what-peer-review-would-add--and-why-this-work-does-not-target-it) for the design rationale.
+**Status:** Priority-establishing terminological deposit. The 1000-Term Compendium is the curated output of a **longitudinal n=1 observation** of daily human–LLM interaction over approximately nine months, published as a timestamped Zenodo record with Semantic Web format extensions, validation shapes, and reference infrastructure. See [study design](METHODOLOGY.md#2-study-design-and-observational-sources) and [how to cite a term](METHODOLOGY.md#11-how-to-cite-the-terminology).
 
 ---
 
@@ -32,7 +32,7 @@
 AUGMANITAI is **purely descriptive linguistic-terminological research** into phenomena observable at the human–AI interface. It is **not normative**, makes **no recommendations for action**, and is **not a diagnostic, medical, psychological, legal, or screening instrument**.
 
 - **§1 Descriptive, not normative.** Naming a phenomenon is not an endorsement, recommendation, or evaluation of the described behavior.
-- **§11 Independent research.** No external funding, no sponsorship, **longitudinal n=1 terminological priority deposit (non-peer-reviewed per §11).**
+- **§11 Independent research.** No external funding, no sponsorship, **longitudinal n=1 terminological priority deposit (§11).**
 - **§13 No efficacy claims.** Not a substitute for professional advice (medical, psychological, legal, financial).
 - **§7 18+ only.** The contents are intended exclusively for adult users.
 - **§16 ISO-inspired, not ISO-certified.** The framework is informed by ISO 704 / ISO 1087 / ISO 30042; it is not an ISO-certified deliverable.

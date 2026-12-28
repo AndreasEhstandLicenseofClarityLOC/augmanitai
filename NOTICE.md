@@ -34,7 +34,7 @@ Commercial licensing inquiries regarding the **data layer**: contact the author 
 
 All files in this repository are bound by the **Ethical Disclaimer §1–§20** in
 [`DISCLAIMER.md`](DISCLAIMER.md), in particular:
-- §1 Descriptive, not normative · §11 Non-peer-reviewed (longitudinal n=1 deposit)
+- §1 Descriptive, not normative · §11 Research format (longitudinal n=1 deposit)
 - §13 No efficacy claims · §16 ISO-inspired, not ISO-certified
 - §20 Restricted-application clause (no diagnostic / medical / legal / HR / credit / insurance /
   surveillance / profiling use).

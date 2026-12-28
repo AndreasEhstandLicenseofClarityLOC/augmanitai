@@ -2,7 +2,7 @@
 
 > **Scope.** This document is the forward-looking complement to §20 of [DISCLAIMER.md](DISCLAIMER.md). Where §20 says *what AUGMANITAI must not be used for*, this document says *what foreseeable misuse looks like, how §20 mitigates it, and which residual risks remain*. It is written in the style of an ACM / NeurIPS broader-impact and dual-use statement.
 >
-> **Status per §11 and §1 of [DISCLAIMER.md](DISCLAIMER.md).** AUGMANITAI is a non-peer-reviewed, descriptive, **longitudinal n=1 terminological priority deposit** (see [METHODOLOGY.md §2.0](METHODOLOGY.md#20-study-design-longitudinal-n1)). This dual-use statement does not transform it into a safety product, a regulatory artefact, or a normative framework. It is a transparency document.
+> **Status per §11 and §1 of [DISCLAIMER.md](DISCLAIMER.md).** AUGMANITAI is a descriptive, **longitudinal n=1 terminological priority deposit** (see [METHODOLOGY.md §2.0](METHODOLOGY.md#20-study-design-longitudinal-n1)). This dual-use statement does not transform it into a safety product, a regulatory artefact, or a normative framework. It is a transparency document.
 
 ---
 
@@ -67,9 +67,9 @@ The following list is not exhaustive. It is a deliberately concrete enumeration 
 
 **Expected damage.** Reputational damage to the terminology itself; erosion of any real epistemic value the terms might have; association of the author's name with content the author did not endorse.
 
-**§20 mitigation.** §20 does not directly address this vector. The practical mitigation is §1 (descriptive, not normative) and §11 (non-peer-reviewed status) together with the n=1 longitudinal framing in [METHODOLOGY.md §2.0](METHODOLOGY.md#20-study-design-longitudinal-n1) — any citation that implies AUGMANITAI endorses a conclusion, or that treats it as population-level evidence, is misrepresenting the framework.
+**§20 mitigation.** §20 does not directly address this vector. The practical mitigation is §1 (descriptive, not normative) and §11 (working-paper status) together with the n=1 longitudinal framing in [METHODOLOGY.md §2.0](METHODOLOGY.md#20-study-design-longitudinal-n1) — any citation that implies AUGMANITAI endorses a conclusion, or that treats it as population-level evidence, is misrepresenting the framework.
 
-**Residual risk.** **Moderate to high.** Bad-faith citation is extremely hard to prevent. The terminology's credibility floor is deliberately visible (priority deposit, n=1 longitudinal observation by a single curator, non-peer-reviewed) precisely so that any bad-faith over-reading can be cheaply refuted against the deposit's own self-description.
+**Residual risk.** **Moderate to high.** Bad-faith citation is extremely hard to prevent. The terminology's credibility floor is deliberately visible (priority deposit, n=1 longitudinal observation by a single curator) precisely so that any bad-faith over-reading can be cheaply refuted against the deposit's own self-description.
 
 ### 2.6 Training-data contamination attacks
 

@@ -2,7 +2,7 @@
 
 > **Scope.** This document describes the methodological choices behind the AUGMANITAI 1000-Term Compendium. It is intended to make the framework legible for reviewers, replicators, and critics. Reading this document does not require agreement with the choices; the document's purpose is to make the choices *visible and criticizable*.
 >
-> **Status per §11 of [DISCLAIMER.md](DISCLAIMER.md).** AUGMANITAI is a non-peer-reviewed, longitudinal n=1 terminological priority deposit. Nothing in this document claims the authority of a peer-reviewed publication, and the artefact is not designed to target one. The scope boundaries listed in §10 are the boundaries of an n=1 longitudinal deposit — they are not defects of a larger study that this is trying to be.
+> **Status per §11 of [DISCLAIMER.md](DISCLAIMER.md).** AUGMANITAI is a longitudinal n=1 terminological priority deposit. The observations come from one curator. Section 10 describes the scope of the record.
 >
 > **Scope per §1 of [DISCLAIMER.md](DISCLAIMER.md).** The framework is descriptive, not normative. Methodological choices describe *how the terminology was constructed*, not *how LLMs should be built, used, or regulated*.
 
@@ -23,7 +23,6 @@ What AUGMANITAI is therefore **not**:
 - a dataset for training or fine-tuning
 - a diagnostic or screening instrument (see §20 of [DISCLAIMER.md](DISCLAIMER.md))
 - a theory of mind, cognition, or consciousness — in machines or humans
-- a replacement for peer-reviewed literature
 - **a claim of invention for every single term it lists** — see §2
 
 ## Scope: what is and is not claimed
@@ -42,7 +41,7 @@ AUGMANITAI v1.0 makes a narrow, defensible set of claims. It is important to sta
 
 1. **It does not claim invention of every term.** Some terms are drawn from existing literature or from community discourse and are included in the schema because the schema needed a label for the phenomenon. Others are newly introduced labels for phenomena that the curator could not find a shared name for in the sources scanned. The repository does not mark which terms fall into which category at the term level, because in practice the boundary is fuzzy — a term can be a minor re-formulation of an existing concept, a synthesis of multiple existing concepts, or a genuinely new label. **The priority deposit covers the schema as a whole, not each individual term.**
 2. **It does not claim exhaustiveness.** The scan of existing literature was thorough but not systematic in the Cochrane-review sense. A prior term that the curator did not encounter is possible and will be acknowledged and attributed if brought to the curator's attention.
-3. **It does not claim peer-reviewed status.** See §11. AUGMANITAI is a terminological priority deposit, not a peer-reviewed publication, and does not target peer review as its validation mechanism.
+3. **It records terminology over time.** See §11 for the purpose of the deposit.
 4. **It does not claim cross-cultural or cross-linguistic universality.** See the language-coverage limitation in §2 below.
 5. **It does not claim predictive, diagnostic, or operational value.** See §20 of [DISCLAIMER.md](DISCLAIMER.md).
 
@@ -178,7 +177,7 @@ The entries below are not defects of a larger study that AUGMANITAI v1.0 fails t
 | B1 | No inter-observer reliability | n=1 design by construction (see §4) | Independent multi-annotator study using the schema as given |
 | B2 | Model coverage dominated by Claude / Gemini / Grok | These were the systems the single observer used daily | Broadened observation with open-weights families |
 | B3 | Observation window predominantly DE/EN | Single observer's working languages | Cross-linguistic elicitation with other language pairs |
-| B4 | No peer-review certification | Priority deposit, not a peer-reviewed publication (§11) | Independent submission by a third party, if desired |
+| B4 | Publication format | Versioned terminology deposit (§11) | Compare entries across versions and cite the version used |
 | B5 | No preregistration of elicitation hypotheses | The design is descriptive, not hypothesis-testing | Pre-registered follow-up on specific sub-claims |
 | B6 | No empirical frequency measurement | Out of scope for a case-style record | Corpus study as a separate follow-up |
 | B7 | Philosophical term "phenomenology" may mislead | Terminological ambiguity in the general vocabulary | Disambiguation note (§7 above) |
@@ -188,24 +187,13 @@ The entries below are not defects of a larger study that AUGMANITAI v1.0 fails t
 
 The correct way to "remedy" any row above is not to fix AUGMANITAI v1.0, but to run the independent follow-up study it enables. That is the intended relationship between a priority deposit and the downstream research it makes possible.
 
-## 11. What peer review would add — and why this work does not target it
+## 11. How to cite the terminology
 
-AUGMANITAI v1.0 is a **priority-establishing terminological deposit**, not a peer-reviewed publication. The distinction matters for readers who want to know what the artefact is *for*.
+AUGMANITAI v1.0 documents the terms one curator recorded during daily work with language models. Each version preserves the wording of the definitions and the structure of the vocabulary at a particular date.
 
-**What a priority deposit is.** A priority deposit is a timestamped, cryptographically anchored public record that a particular schema, in a particular form, existed at a particular date. On Zenodo, CERN underwrites the timestamp. The purpose is to make the date of public availability verifiable — so that any later work in the same conceptual space can be compared against the deposit, not the other way around. The value of a priority deposit does not depend on peer review; it depends on the stability of the timestamp and the clarity of the deposited object.
+To cite a term, include its identifier, the version and the DOI of the deposit. To trace a change, compare the entry with its counterpart in another version. To study how widely an observation applies, compare it with observations from other people, languages and settings.
 
-**What peer review would add.** If AUGMANITAI were to enter a peer-review process at a venue familiar with terminology methodology (LREC, TKE, COLING) or human–AI interaction (CHI, CSCW, FAccT), the review would — if the process worked as intended — add:
-
-1. An inter-annotator reliability study on a stratified sample (n ≥ 100 terms, k ≥ 2 independent annotators, Cohen's κ ≥ 0.6 as a minimum).
-2. Cross-linguistic elicitation covering at least one non-Indo-European language.
-3. An empirical frequency study against a controlled corpus of human–LLM interactions.
-4. Pre-registration of hypotheses for any revision that expands the compendium.
-5. A temporal pre/post-publication contamination control, as described in §9.
-6. External challenge to the lumping/splitting decisions of the single annotator.
-
-**Why v1.0 does not target peer review.** The purpose of AUGMANITAI v1.0 is to establish the date and form of the schema, not to argue its correctness in front of a peer-review committee. The curator considers the priority-deposit route adequate for the narrow question the compendium asks (see §1). Readers who want the items in the list above are invited to conduct them as independent studies — the replication path in §8 is designed to make that possible without the curator's participation. A future revision may or may not pursue a subset of those items; the decision is intentionally deferred.
-
-**What this means for the reader.** AUGMANITAI v1.0 should be cited the way a timestamped dataset or a technical report is cited, not the way a peer-reviewed article is cited. A reader who requires peer-reviewed evidence for a claim should treat AUGMANITAI as a source of candidate terminology to test, not as a source of validated findings.
+[Articles by Andreas Ehstand and their external review records](https://augmanitai.com/en/proof/#fachbegutachtung)
 
 ## 12. Contact and correction
 

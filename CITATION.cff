@@ -9,7 +9,7 @@ abstract: >-
   not ISO-certified) and serialized with W3C SKOS, SKOS-XL, OntoLex-Lemon, SHACL,
   and JSON-LD, with a TBX export. The compendium is the curated output of a
   longitudinal n=1 observation of daily human–LLM interaction and is offered as
-  descriptive linguistic research (non-peer-reviewed). The priority claim covers
+  descriptive linguistic research. The priority claim covers
   the schema as a whole — its selection, definition, relation structure, and
   serialization — not the invention of each individual term; some terms are imported
   from prior literature, some are re-formulations, and some are newly introduced

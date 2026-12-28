@@ -6,7 +6,7 @@
 
 AUGMANITAI is purely descriptive linguistic-terminological research.
 - §1 Descriptive, not normative.
-- §11 Non-peer-reviewed. AUGMANITAI is a longitudinal n=1 terminological priority deposit, not a peer-reviewed publication. See METHODOLOGY.md §2.0.
+- §11 AUGMANITAI is a longitudinal n=1 terminological priority deposit. See METHODOLOGY.md §2.
 - §13 No efficacy claims, not a substitute for professional advice.
 - §7 18+ only.
 - §20 Must not be used as diagnostic label, medical/psychological classification, legal categorization, HR screening, credit scoring, insurance assessment, state surveillance, or profiling mechanism.
@@ -57,7 +57,7 @@ Per §16 of the Ethical Disclaimer, AUGMANITAI is ISO-inspired, not ISO-certifie
 - SPDX expression: CC-BY-NC-ND-4.0 AND Apache-2.0
 - Term count: 1000
 - Language: English (primary)
-- Status: Longitudinal n=1 terminological priority deposit (non-peer-reviewed, §11)
+- Status: Longitudinal n=1 terminological priority deposit (§11)
 
 ## Citation
 

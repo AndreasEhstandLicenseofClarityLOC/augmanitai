@@ -47,6 +47,6 @@ For citation, retain both the term ID and the archive DOI. The JSON's source blo
 
 The source declares **CC BY-NC-ND 4.0**. Public availability does not grant unrestricted adaptation, commercial redistribution or any extra rights through this guide. Consult the source licence for a proposed use.
 
-Checked on 21 September 2026. These checks concern fields, identifiers and availability, not scientific validation or widespread adoption.
+Checked on 21 September 2026. These checks cover fields, identifiers and availability.
 
 [Nine research and creative reading paths](COLLABORATION.md) · [Research index](README.md)

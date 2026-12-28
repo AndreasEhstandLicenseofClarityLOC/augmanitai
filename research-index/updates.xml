@@ -3,7 +3,7 @@
 <channel>
 <title>Andreas Ehstand — selected publication updates</title>
 <link>https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/</link>
-<description>AI-generated, author-maintained navigation to selected publications. Entries retain their source publication dates and link to the original works. Inclusion does not imply peer review or validation.</description>
+<description>AI-generated, author-maintained navigation to selected publications. Entries retain their source publication dates and link to the original works. Each entry links to its source.</description>
 <language>en</language>
 <atom:link href="https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/updates.xml" rel="self" type="application/rss+xml"/>
 <item>

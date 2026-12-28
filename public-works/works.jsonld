@@ -74,7 +74,7 @@
       "@type": "Collection",
       "@id": "https://doi.org/10.5281/zenodo.22763843",
       "name": "AUGMANITAI: Selected Public Works — Thoughts, Images, Moving Works, and Interaction",
-      "description": "An author-curated link catalogue by Andreas Ehstand, describing three public entry points: concepts and visual art, AI-generated short films, and a research perspective on interaction in mixed teams. Compiled from public page text on 15 September 2026; not exhaustive and not a peer-reviewed research-results publication.",
+      "description": "An author-curated link catalogue by Andreas Ehstand, describing three public entry points: concepts and visual art, AI-generated short films, and a research perspective on interaction in mixed teams. Compiled from public page text on 15 September 2026; selected bibliographic records.",
       "author": {
         "@id": "https://augmanitai.com/#andreas-ehstand"
       },

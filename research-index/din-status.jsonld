@@ -142,7 +142,7 @@
       "datePublished": "2026-09-01",
       "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
       "genre": "Dataset",
-      "creativeWorkStatus": "Self-published; peer-review status not established by this catalogue",
+      "creativeWorkStatus": "Self-published",
       "creator": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
       }
@@ -182,7 +182,7 @@
       "datePublished": "2026-08-30",
       "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
       "genre": "Working paper",
-      "creativeWorkStatus": "Self-published; peer-review status not established by this catalogue",
+      "creativeWorkStatus": "Self-published",
       "creator": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
       }
@@ -222,7 +222,7 @@
       "datePublished": "2026-06-09",
       "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
       "genre": "Working paper",
-      "creativeWorkStatus": "Descriptive practitioner framework with open hypotheses; no independent peer review or measured performance gain established by this catalogue",
+      "creativeWorkStatus": "Descriptive practitioner framework with open hypotheses. The paper proposes questions for future measurement",
       "creator": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
       }
@@ -262,7 +262,7 @@
       "datePublished": "2026-10-10",
       "license": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
       "genre": "Preprint",
-      "creativeWorkStatus": "Self-published conceptual preprint; peer-review status and training efficacy not established by this catalogue",
+      "creativeWorkStatus": "Self-published conceptual preprint",
       "creator": {
         "@id": "https://orcid.org/0009-0006-3773-7796"
       }

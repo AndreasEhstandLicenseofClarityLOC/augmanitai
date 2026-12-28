@@ -1,6 +1,6 @@
 {
   "title": "AUGMANITAI Compendium",
-  "description": "AUGMANITAI is a curated terminology framework for phenomena at the human–AI interface, formalized as an RDF knowledge graph informed by ISO 704 / ISO 1087 / ISO 30042 (ISO-inspired, not ISO-certified) and serialized with W3C SKOS, SKOS-XL, OntoLex-Lemon, SHACL, and JSON-LD, plus a TBX export. Descriptive linguistic research, longitudinal n=1 terminological priority deposit (non-peer-reviewed per §11). See DISCLAIMER.md (§1–§20) for the full ethical disclaimer and restricted-application clause (§20).",
+  "description": "AUGMANITAI is a curated terminology framework for phenomena at the human–AI interface, formalized as an RDF knowledge graph informed by ISO 704 / ISO 1087 / ISO 30042 (ISO-inspired, not ISO-certified) and serialized with W3C SKOS, SKOS-XL, OntoLex-Lemon, SHACL, and JSON-LD, plus a TBX export. Descriptive linguistic research, longitudinal n=1 terminological priority deposit (§11). See DISCLAIMER.md (§1–§20) for the full ethical disclaimer and restricted-application clause (§20).",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "CC-BY-NC-ND-4.0",

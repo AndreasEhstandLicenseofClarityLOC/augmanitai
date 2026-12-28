@@ -7,7 +7,7 @@
 AI-generated navigation update. These links identify public sources and their stated limits.
 
 - [Research and source index](https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/): selected publications, reading paths and bibliographic exports by Andreas Ehstand.
-- [Feeling Understood by Conversational AI — full abstract](https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/feeling-understood.html): source abstract, citation metadata and original-file link for DOI 10.5281/zenodo.22871354. Conceptual working paper; no participant study, empirical validation or peer review is claimed.
+- [Feeling Understood by Conversational AI — full abstract](https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/feeling-understood.html): source abstract, citation metadata and original-file link for DOI 10.5281/zenodo.22871354. Conceptual working paper; the paper outlines a proposed study design.
 - [Selected publication updates (RSS)](https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/updates.xml): source-linked updates with original publication dates.
 - [External-publication graph (JSON-LD)](https://andreasehstandlicenseofclarityloc.github.io/augmanitai/research-index/external-publications.jsonld): separately attributed publications and their documented editorial relationships. Sharing an issue does not imply coauthorship or endorsement.
 
@@ -17,7 +17,7 @@ A deposit date or catalogue entry alone does not establish scientific validity o
 
 AUGMANITAI is purely descriptive linguistic-terminological research.
 - §1 Descriptive, not normative.
-- §11 Non-peer-reviewed (longitudinal n=1 terminological priority deposit). See METHODOLOGY.md §2.0.
+- §11 Research format (longitudinal n=1 terminological priority deposit). See METHODOLOGY.md §2.0.
 - §13 No efficacy claims; not a substitute for professional advice.
 - §7 18+ only.
 - §16 ISO-inspired, not ISO-certified.

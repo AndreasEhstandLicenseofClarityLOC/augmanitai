@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing to AUGMANITAI. This document describes how contributions are accepted and reviewed.
 
-> **Precondition.** Every contributor is bound by the project's **Ethical Disclaimer §1–§20** ([`DISCLAIMER.md`](DISCLAIMER.md)). By opening an issue or submitting a pull request you acknowledge that AUGMANITAI is descriptive linguistic-terminological research, a non-peer-reviewed longitudinal n=1 terminological priority deposit, 18+ only, and subject to the §20 restricted-applications clause. Contributions that reframe or repurpose the vocabulary for diagnostic, medical, HR screening, credit scoring, insurance, military/intel classification, surveillance, or profiling use will be rejected on sight.
+> **Precondition.** Every contributor is bound by the project's **Ethical Disclaimer §1–§20** ([`DISCLAIMER.md`](DISCLAIMER.md)). By opening an issue or submitting a pull request you acknowledge that AUGMANITAI is descriptive linguistic-terminological research, a longitudinal n=1 terminological priority deposit, 18+ only, and subject to the §20 restricted-applications clause. Contributions that reframe or repurpose the vocabulary for diagnostic, medical, HR screening, credit scoring, insurance, military/intel classification, surveillance, or profiling use will be rejected on sight.
 
 Before contributing, please read:
 - [Ethical Disclaimer §1–§20](DISCLAIMER.md) — mandatory

@@ -43,7 +43,7 @@
     kg:work <https://doi.org/10.5281/zenodo.23279129> .
 
 <https://doi.org/10.5281/zenodo.20613914> a :CreativeWork ;
-    :creativeWorkStatus "Descriptive practitioner framework with open hypotheses; no independent peer review or measured performance gain established by this catalogue" ;
+    :creativeWorkStatus "Descriptive practitioner framework with open hypotheses. The paper proposes questions for future measurement" ;
     :creator <https://orcid.org/0009-0006-3773-7796> ;
     :datePublished "2026-06-09" ;
     :genre "Working paper" ;
@@ -55,7 +55,7 @@
     :url "https://zenodo.org/records/20613914" .
 
 <https://doi.org/10.5281/zenodo.22172128> a :CreativeWork ;
-    :creativeWorkStatus "Self-published; peer-review status not established by this catalogue" ;
+    :creativeWorkStatus "Self-published" ;
     :creator <https://orcid.org/0009-0006-3773-7796> ;
     :datePublished "2026-08-30" ;
     :genre "Working paper" ;
@@ -67,7 +67,7 @@
     :url "https://zenodo.org/records/22172128" .
 
 <https://doi.org/10.5281/zenodo.22228966> a :Dataset ;
-    :creativeWorkStatus "Self-published; peer-review status not established by this catalogue" ;
+    :creativeWorkStatus "Self-published" ;
     :creator <https://orcid.org/0009-0006-3773-7796> ;
     :datePublished "2026-09-01" ;
     :genre "Dataset" ;
@@ -79,7 +79,7 @@
     :url "https://zenodo.org/records/22228966" .
 
 <https://doi.org/10.5281/zenodo.23279129> a :CreativeWork ;
-    :creativeWorkStatus "Self-published conceptual preprint; peer-review status and training efficacy not established by this catalogue" ;
+    :creativeWorkStatus "Self-published conceptual preprint" ;
     :creator <https://orcid.org/0009-0006-3773-7796> ;
     :datePublished "2026-10-10" ;
     :genre "Preprint" ;

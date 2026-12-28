@@ -9,7 +9,7 @@ All community members, contributors, and maintainers are bound by the
 Participating in the community means acknowledging that AUGMANITAI is:
 
 - **Descriptive, not normative** (§1) — naming a phenomenon is not endorsement.
-- **Non-peer-reviewed longitudinal n=1 terminological priority deposit** (§11; see [METHODOLOGY.md §2.0](../METHODOLOGY.md#20-study-design-longitudinal-n1)).
+- **Longitudinal n=1 terminological priority deposit** (§11; see [METHODOLOGY.md §2.0](../METHODOLOGY.md#20-study-design-longitudinal-n1)).
 - **Not a diagnostic, medical, psychological, legal, or screening instrument** (§5, §6, §13).
 - **18+ only** (§7).
 - **Restricted in application** (§20) — the vocabulary must not be used as a diagnostic label, medical classification, psychological screening, legal categorization, military or intelligence classification, HR screening, credit scoring, insurance assessment, state surveillance, or profiling mechanism.

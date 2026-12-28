@@ -23,7 +23,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). AUG
 - Demo swarms: LangGraph, CrewAI, AutoGen reference examples with mock LLMs.
 
 ### Notes
-- This repository contains a non-peer-reviewed longitudinal n=1 terminological priority deposit (§11; see METHODOLOGY.md §2.0).
+- This repository contains a longitudinal n=1 terminological priority deposit (§11; see METHODOLOGY.md §2.0).
 - Framework is ISO-inspired, not ISO-certified (§16).
 - Restricted applications per §20: no diagnostic, medical, HR, credit-scoring, surveillance, or profiling use.
 

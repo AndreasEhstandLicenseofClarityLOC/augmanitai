@@ -32,7 +32,7 @@ The referenced Signature Films are AI-generated, including depicted people. The 
 
 ## Intended use and scope
 
-Use the records for discovery, attribution and source navigation. The selection is a small, author-specific view of a wider body of work. It is not exhaustive or representative of the AI-art field. SWAMANITAI is described as a research perspective; the records do not establish a deployed robotics system, model performance, peer review or priority of invention. No model weights, benchmarks, training examples, private correspondence or original media files are included.
+Use the records for discovery, attribution and source navigation. The selection is a small, author-specific view of a wider body of work. It is not exhaustive or representative of the AI-art field. SWAMANITAI is described as a research perspective; the records do not establish a deployed robotics system, model performance or priority of invention. No model weights, benchmarks, training examples, private correspondence or original media files are included.
 
 ## Attribution and rights
 

@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "AUGMANITAI",
   "alternateName": "AUGMANITAI Compendium",
-  "description": "Curated terminology framework for phenomena at the human–AI interface, with reference tooling and protocol adapters. Formalized as an RDF knowledge graph (SKOS, SKOS-XL, OntoLex-Lemon, SHACL, JSON-LD, TBX). Informed by ISO 704 / ISO 1087 / ISO 30042 (ISO-inspired, not ISO-certified). Descriptive linguistic research, non-peer-reviewed (§11). See DISCLAIMER.md (§1–§20).",
+  "description": "Curated terminology framework for phenomena at the human–AI interface, with reference tooling and protocol adapters. Formalized as an RDF knowledge graph (SKOS, SKOS-XL, OntoLex-Lemon, SHACL, JSON-LD, TBX). Informed by ISO 704 / ISO 1087 / ISO 30042 (ISO-inspired, not ISO-certified). Descriptive linguistic research (§11). See DISCLAIMER.md (§1–§20).",
   "url": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai",
   "codeRepository": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai",
   "programmingLanguage": "Python",

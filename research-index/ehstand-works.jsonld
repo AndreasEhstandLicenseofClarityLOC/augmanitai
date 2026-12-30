@@ -1,0 +1,2555 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://augmanitai.com/#andreas-ehstand",
+      "@type": "Person",
+      "name": "Andreas Ehstand",
+      "url": "https://augmanitai.com/autor/",
+      "sameAs": [
+        "https://orcid.org/0009-0006-3773-7796",
+        "https://openalex.org/A5133243081"
+      ]
+    },
+    {
+      "@id": "https://augmanitai.com/machine/ehstand-works.jsonld",
+      "@type": "Collection",
+      "name": "Andreas Ehstand · Werkverzeichnis / Works",
+      "inLanguage": [
+        "de",
+        "en"
+      ],
+      "url": "https://augmanitai.com/werke/#werkverzeichnis",
+      "hasPart": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25661821"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25330364"
+        },
+        {
+          "@id": "https://zenodo.org/records/25328348"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25136008"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24906805"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24783593"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24712156"
+        },
+        {
+          "@id": "https://itea.org/journals/volume-47-4/reporting-detection-performance-review-steps-ai/"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24332787"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23651417"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23620400"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23529889"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23502021"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23497754"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23494231"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23485826"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23480003"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23466750"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23460470"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23456400"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23453577"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23450750"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23445754"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23444918"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23443409"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23421417"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23421074"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23420369"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23414770"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23411689"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23407990"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23387205"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23381851"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23378657"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23376789"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23374976"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23373559"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23371585"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23367656"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23365731"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23365359"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23364030"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23363896"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23363604"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23352491"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23351552"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23350555"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23349438"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23348325"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23346778"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23345194"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23342710"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23341841"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23337000"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23336999"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23315318"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23313502"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23304665"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23296072"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23295785"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23295783"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23279129"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23218443"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23159790"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23154193"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23151551"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23143811"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23142518"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23138645"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23135535"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23134806"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23134393"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23133634"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23133332"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23133034"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23132929"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22925700"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22909458"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22897795"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22871354"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22763843"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22257381"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22229056"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22228966"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22179215"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990206"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990204"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990202"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990200"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990198"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990196"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990194"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990192"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990190"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990188"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21990186"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21425280"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.20613914"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.20411955"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22256965"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22211952"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22215499"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.22211955"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.25661821",
+      "url": "https://zenodo.org/records/25661821",
+      "name": "Was ein Mensch mit KI verwirklichen kann / What a person can accomplish with AI. Augmanitai 2027–2036",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-26",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25661821"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.25661820"
+      },
+      "hasPart": [
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=4",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=4",
+          "@type": "Chapter",
+          "name": "Wie viel Forschung ist tatsächlich zugänglich?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 4,
+          "pageEnd": 5,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=6",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=6",
+          "@type": "Chapter",
+          "name": "Wann wird eine schnellere Antwort teurer?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 6,
+          "pageEnd": 7,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=8",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=8",
+          "@type": "Chapter",
+          "name": "Welche Information geht in einem grünen Haken verloren?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 8,
+          "pageEnd": 9,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=10",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=10",
+          "@type": "Chapter",
+          "name": "Wie viele Fehler findet ein zweiter Test noch?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 10,
+          "pageEnd": 11,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=12",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=12",
+          "@type": "Chapter",
+          "name": "Was bleibt beim Wechsel des KI-Anbieters?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 12,
+          "pageEnd": 13,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=14",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=14",
+          "@type": "Chapter",
+          "name": "Wie viel von einer starken KI-Praxis lässt sich lehren?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 14,
+          "pageEnd": 15,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=16",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=16",
+          "@type": "Chapter",
+          "name": "Welche Vorhaben werden erstmals möglich?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 16,
+          "pageEnd": 17,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=18",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=18",
+          "@type": "Chapter",
+          "name": "Wenn der Mensch die Arbeit des Agenten übernimmt",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 18,
+          "pageEnd": 19,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=20",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=20",
+          "@type": "Chapter",
+          "name": "Wann lohnt sich ein weiterer Agent?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 20,
+          "pageEnd": 21,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=22",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=22",
+          "@type": "Chapter",
+          "name": "Drei übereinstimmende Agenten, wie viele Belege?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 22,
+          "pageEnd": 23,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=24",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=24",
+          "@type": "Chapter",
+          "name": "Wann macht eine Darstellung etwas sichtbar, das bleibt?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 24,
+          "pageEnd": 25,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=26",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=26",
+          "@type": "Chapter",
+          "name": "Kann man mit KI lernen, schneller zu lernen?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 26,
+          "pageEnd": 27,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=28",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=28",
+          "@type": "Chapter",
+          "name": "Wie viele Aufträge schafft die ganze Schicht?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 28,
+          "pageEnd": 29,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=30",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=30",
+          "@type": "Chapter",
+          "name": "Was sieht ein Spieler nach dem Abschalten der KI?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 30,
+          "pageEnd": 31,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=32",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=32",
+          "@type": "Chapter",
+          "name": "Kann ein Nachfolger begründet anders entscheiden?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 32,
+          "pageEnd": 33,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=34",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=34",
+          "@type": "Chapter",
+          "name": "Wie lange trägt ein Auftrag ohne neue Absprache?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 34,
+          "pageEnd": 35,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=36",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=36",
+          "@type": "Chapter",
+          "name": "Wer behält den Gewinn aus besserer KI-Arbeit?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 36,
+          "pageEnd": 37,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=38",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=38",
+          "@type": "Chapter",
+          "name": "Was bleibt von einer Denkweise nach drei Übergaben?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 38,
+          "pageEnd": 39,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=40",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=40",
+          "@type": "Chapter",
+          "name": "Augmanitai als Menschentyp oder als Verlauf?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 40,
+          "pageEnd": 41,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        },
+        {
+          "@id": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=42",
+          "url": "https://zenodo.org/records/25661821/files/Augmanitai-2027-2036-Ehstand-v1.pdf#page=42",
+          "@type": "Chapter",
+          "name": "Wächst menschliche Handlungsfähigkeit exponentiell?",
+          "author": {
+            "@id": "https://augmanitai.com/#andreas-ehstand"
+          },
+          "pageStart": 42,
+          "pageEnd": 43,
+          "isPartOf": {
+            "@id": "https://doi.org/10.5281/zenodo.25661821"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.25330364",
+      "url": "https://zenodo.org/records/25330364",
+      "name": "Augmanitai als Menschentyp und die fünfte Stufe / Augmanitai as a human type and the fifth stage. A documented history, 2023–2026. Quellenband / Source volume 1.0",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-17",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25330364"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.25330363"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://zenodo.org/records/25328348",
+      "url": "https://zenodo.org/records/25328348",
+      "name": "Augmanitai and the Fifth Stage / Augmanitai und die fünfte Stufe. Three working papers by Andreas Ehstand. Terminology register, addendum 1.2",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-17",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25328348"
+      },
+      "version": "1.2",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22215500"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.25136008",
+      "url": "https://zenodo.org/records/25136008",
+      "name": "What Survives an AI Handoff? Seven Working Papers on Evidence, Performance and Human Development",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-12",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25136008"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.25136007"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24906805",
+      "url": "https://zenodo.org/records/24906805",
+      "name": "Sovereign Cognitive Delegation: How Advances in AI Can Change What a Person Can Do",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-07",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24906805"
+      },
+      "version": "0.4",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24902407"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24783593",
+      "url": "https://zenodo.org/records/24783593",
+      "name": "AUGMANITAI-Arbeitsformen. Ein Gedanke in mehreren Werken und Lernen im Mensch–KI-Verbund",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-03",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24783593"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24783592"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24712156",
+      "url": "https://zenodo.org/records/24712156",
+      "name": "Magic through Execution. Wie ein Mensch mit seinem KI-Schwarm dauerhaft mehr verwirklichen kann",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-12-01",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24712156"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24712155"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://itea.org/journals/volume-47-4/reporting-detection-performance-review-steps-ai/",
+      "url": "https://itea.org/journals/volume-47-4/reporting-detection-performance-review-steps-ai/",
+      "name": "Reporting the Detection Performance of Review Steps for AI Output",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.61278/itea.47.4.1008"
+      },
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "sameAs": "https://doi.org/10.61278/itea.47.4.1008",
+      "datePublished": "2026-12"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24332787",
+      "url": "https://zenodo.org/records/24332787",
+      "name": "AUGMANITAI: Tracing Self-Definition in Intensive Human–AI Practice",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-11-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24332787"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24332786"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23651417",
+      "url": "https://zenodo.org/records/23651417",
+      "name": "Zivile KI-Systeme lesen: Werkzeugergebnisse und Frühwarnberichte",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-25",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23651417"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23651416"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23620400",
+      "url": "https://zenodo.org/records/23620400",
+      "name": "ROBMANITAI: Zivile Robotersysteme und Ressourcenberichte für KI – Definitionssammlung",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-24",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23620400"
+      },
+      "version": "0.3",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23344155"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23529889",
+      "url": "https://zenodo.org/records/23529889",
+      "name": "Semanturgie: Referenzen, Kodierung und kontrollierte Interpretation – Sammlung zur Textrepräsentation",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-21",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23529889"
+      },
+      "version": "0.2",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23344536"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23502021",
+      "url": "https://zenodo.org/records/23502021",
+      "name": "Semanturgie: Endliche Automaten und Sprachvergleich. Band 4: Wortakzeptanz, Produkte, Quotienten und Teilmengendarstellung",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-20",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23502021"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23502020"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23497754",
+      "url": "https://zenodo.org/records/23497754",
+      "name": "Wissenschaftliche Visualisierung und Diagrammprüfung. Band 1: Skalen, Aggregation, Histogramme, Intervalle und Ausgabegrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-20",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23497754"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23497753"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23494231",
+      "url": "https://zenodo.org/records/23494231",
+      "name": "Sustained Human–AI Collaboration as a Developmental Continuum: Continuity, Adaptation, Positive Consequences and the Limits of a Twelve-Month Rule (DE/EN)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-20",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23494231"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23494230"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23485826",
+      "url": "https://zenodo.org/records/23485826",
+      "name": "Endliche Höhenraster. Band 1: Masken, Differenzen, Interpolation, Aggregation und Vergleichsgrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-19",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23485826"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23485825"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23480003",
+      "url": "https://zenodo.org/records/23480003",
+      "name": "Objektbeschreibung und Sammlungen. Band 1: Kennungen, Aussagen, Belege, Darstellungen, Fassungen und Bestandsbezüge",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-19",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23480003"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23480002"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23466750",
+      "url": "https://zenodo.org/records/23466750",
+      "name": "Gitter und endliche Zellmuster. Band 1: Ebenenbasen, Motive, Symmetrien, Ausschnittsvergleiche und exakte Nachweise",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-19",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23466750"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23466749"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23460470",
+      "url": "https://zenodo.org/records/23460470",
+      "name": "Endliche Wahrscheinlichkeitsräume. Band 1: Ereignisse, Konditionierung, Momente, Kopplungen und endliche Nachweise",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23460470"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23460469"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23456400",
+      "url": "https://zenodo.org/records/23456400",
+      "name": "Fiktive Wasserbilanzen. Band 1: Konten, Zeitverträge, gekoppelte Bilanzen und endliche Nachweise",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23456400"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23456399"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23453577",
+      "url": "https://zenodo.org/records/23453577",
+      "name": "Konvexe Formen und Hüllen. Band 1: Punkte, Generatoren, Stützbedingungen und überprüfbare Zertifikate",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23453577"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23453576"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23450750",
+      "url": "https://zenodo.org/records/23450750",
+      "name": "Endliche diskrete Signalprüfung. Band 1: Folgen, Faltung, Fourierdarstellung und numerische Prüfgrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23450750"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23450749"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23445754",
+      "url": "https://zenodo.org/records/23445754",
+      "name": "ROBMANITAI: Endliche propositionale Ablaufplanung. Band 4",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23445754"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23445753"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23444918",
+      "url": "https://zenodo.org/records/23444918",
+      "name": "EDUMANITAI: Endliche Zählaufgaben und Lösungsprüfung. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23444918"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23444917"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23443409",
+      "url": "https://zenodo.org/records/23443409",
+      "name": "POLMANITAI: 500 Begriffe für KI, Politik und öffentliche Institutionen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23443409"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23443408"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23421417",
+      "url": "https://zenodo.org/records/23421417",
+      "name": "AUGMANITAI Data Catalog and Web Integration, version 0.4: DCAT and schema.org Description of the Persistently Identified AUGMANITAI Datasets",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23421417"
+      },
+      "version": "0.4",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23412429"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23421074",
+      "url": "https://zenodo.org/records/23421074",
+      "name": "AUGMANITAI Core Vocabulary, version 1.5: Living Bilingual Terms for Human Oversight of AI Agents, Work, Learning, Creative Writing, Thinking with Language Models, Cities, Play, Visual Art, Voice, Transport and Language",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23421074"
+      },
+      "version": "1.5",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23407621"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23420369",
+      "url": "https://zenodo.org/records/23420369",
+      "name": "Meaning and Validity of Stored Memory Items: Test Set with Reference Checker (v0.4)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23420369"
+      },
+      "version": "0.4",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23414158"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23414770",
+      "url": "https://zenodo.org/records/23414770",
+      "name": "Meaning and validity of stored statements (mv), version 0.1: OWL module, SHACL rules and JSON-LD context",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23414770"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23414769"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23411689",
+      "url": "https://zenodo.org/records/23411689",
+      "name": "AUGMANITAI Dimensions Register, version 0.1: MANITAI Fields of Phenomena between People and AI with Persistent Identifiers",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23411689"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23411688"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23407990",
+      "url": "https://zenodo.org/records/23407990",
+      "name": "AUGMANITAI Oversight Record Vocabulary, version 0.1: OWL Classes and SHACL Rules for Records of Human Oversight Acts",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-16",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23407990"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23407989"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23387205",
+      "url": "https://zenodo.org/records/23387205",
+      "name": "Geltungs-Prüfkunde: Algebraische Strukturprüfungen. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-15",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23387205"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23387204"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23381851",
+      "url": "https://zenodo.org/records/23381851",
+      "name": "Feldbildung: Messgrößen und Modellvergleiche. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-15",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23381851"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23381850"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23378657",
+      "url": "https://zenodo.org/records/23378657",
+      "name": "CCM: Endliche Zustandsgraphen und Erreichbarkeit. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23378657"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23378656"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23376789",
+      "url": "https://zenodo.org/records/23376789",
+      "name": "Semanturgie: Relationale Datentabellen und Schlüsselbedingungen. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23376789"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23376788"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23374976",
+      "url": "https://zenodo.org/records/23374976",
+      "name": "Synmanitik: Quellengebundene Aussagenprüfung. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23374976"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23374975"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23373559",
+      "url": "https://zenodo.org/records/23373559",
+      "name": "Systematische Neologie: Textbelege und Bedeutungsgebrauch. Band 3",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23373559"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23373558"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23371585",
+      "url": "https://zenodo.org/records/23371585",
+      "name": "Geltungs-Prüfkunde: Endliche Gegenmodelle und Schlussprüfung. Band 2",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23371585"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23371584"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23367656",
+      "url": "https://zenodo.org/records/23367656",
+      "name": "Wissenschaftliche Feldbildung: Forschungsfragen und prüfbare Abgrenzung. Band 2",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23367656"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23367655"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23365731",
+      "url": "https://zenodo.org/records/23365731",
+      "name": "CCM: Relationstypen und Interpretationswechsel. Band 2",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23365731"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23365730"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23365359",
+      "url": "https://zenodo.org/records/23365359",
+      "name": "EDUMANITAI: Wissenschaftliche Aufgabenstellungen und Lösungsbelege. Band 2",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23365359"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23365358"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23364030",
+      "url": "https://zenodo.org/records/23364030",
+      "name": "Synmanitik: Rückfragen und kontrollierte Dokumentumsetzung. Band 2 - Annahmen, Befunde und Umsetzungsgrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23364030"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23364029"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23363896",
+      "url": "https://zenodo.org/records/23363896",
+      "name": "Systematische Neologie: Merkmalsbedingungen und Definitionstests. Band 2 - Extensionen, Kontexte und Beleggrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23363896"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23363895"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23363604",
+      "url": "https://zenodo.org/records/23363604",
+      "name": "EDUMANITAI: Wissenschaftliche Lernmaterialien. Band 1 - Struktur, Inhaltsunterscheidungen und begrenzte Materialprüfung",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23363604"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23363603"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23352491",
+      "url": "https://zenodo.org/records/23352491",
+      "name": "ROBMANITAI: Raumbezug und Koordinatentransformation. Band 3 - Geometrische Darstellungen, Konventionen und nachvollziehbare Modellprüfungen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-14",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23352491"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23352490"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23351552",
+      "url": "https://zenodo.org/records/23351552",
+      "name": "Semanturgie: Abfragen, Datenansichten und nachvollziehbare Ergebnissemantik. Band 2 - Muster, Bindungen, Mehrfachvorkommen und kontrollierte Interpretation",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23351552"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23351551"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23350555",
+      "url": "https://zenodo.org/records/23350555",
+      "name": "Geltungs-Prüfkunde: Beitragsansprüche, Vergleichsbasis und Belegtragfähigkeit. Band 1 - Aussagen, Modelle, Quellen und kontrollierte Schlussreichweite",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23350555"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23350554"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23349438",
+      "url": "https://zenodo.org/records/23349438",
+      "name": "ROBMANITAI: Zeitplanung und Ausführung ziviler Robotersysteme. Band 2 - Instanzen, Scheduling, Ressourcen und zeitliche Beleggrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23349438"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23349437"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23348325",
+      "url": "https://zenodo.org/records/23348325",
+      "name": "Wissenschaftliche Feldbildung: Forschungsfragen und Beitragsansprüche. Band 1 - Gegenstände, Verfahren, Organisation und kontrollierte Entwicklung",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23348325"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23348324"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23346778",
+      "url": "https://zenodo.org/records/23346778",
+      "name": "Cognitive Continuity Methodology: Unterscheidungen bei Übergängen. Band 1 - Bedingungen, Erhalt, Verlust, formaler Vergleich und prüfbare Herkunft",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23346778"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23346777"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23345194",
+      "url": "https://zenodo.org/records/23345194",
+      "name": "Synmanitik: Gemeinsame Wissensentwicklung durch Menschen und KI. Band 1 - Beiträge, Erfahrungsbezüge, Vergleichsbedingungen und kontrollierte Fortsetzung",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23345194"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23345193"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23342710",
+      "url": "https://zenodo.org/records/23342710",
+      "name": "Systematische Neologie: Begriffe und Benennungen. Band 1 - Bildung, Abgrenzung, Übersetzung und kontrollierte Revision",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23342710"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23342709"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23341841",
+      "url": "https://zenodo.org/records/23341841",
+      "name": "ROBMANITAI: Grundbegriffe ziviler Robotersysteme. Band 1 - Aufgaben, Schnittstellen, Koordination und Beleggrenzen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23341841"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23341840"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23337000",
+      "url": "https://zenodo.org/records/23337000",
+      "name": "Wissenschaftsebenen als Beziehungen: Begriffe, Gegenstände und Begründungen in einer revidierbaren Forschungsarchitektur",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23337000"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23336997"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23336999",
+      "url": "https://zenodo.org/records/23336999",
+      "name": "Antwortbezogene KI-Selbstauskunft: Fünffeldiger Prompt und demonstratives Beispiel aus einer BVMID-Vortragsfassung (Juli 2026)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-13",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23336999"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23336998"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23315318",
+      "url": "https://zenodo.org/records/23315318",
+      "name": "Eine Organisation, die mit ihrer ganzen Intelligenz arbeitet",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-12",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23315318"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23315317"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23313502",
+      "url": "https://zenodo.org/records/23313502",
+      "name": "Gedankendefinitionen als Kunstgegenstand: Eine konkrete Betrachtung von The Blending Effect",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-12",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23313502"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23313499"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23304665",
+      "url": "https://zenodo.org/records/23304665",
+      "name": "Artikulation, Bedeutung und Geltung in hybriden Systemen: Zwei konzeptionelle Forschungsaufsätze",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-11",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23304665"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23304664"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23296072",
+      "url": "https://zenodo.org/records/23296072",
+      "name": "A Shared Vocabulary for Crew–AI Interaction in Spaceflight: System Categories, Autonomy Levels and Communication Protocols (Conceptual Note)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-11",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23296072"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23296071"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23295785",
+      "url": "https://zenodo.org/records/23295785",
+      "name": "A Substrate-Independent Meaning Vocabulary for Brain–Computer Interface Intents (Conceptual Note)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-11",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23295785"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23295784"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23295783",
+      "url": "https://zenodo.org/records/23295783",
+      "name": "Provenance Records for Human–AI Work: Timestamped Hashes and Versioned Definitions as Verification Practice (Conceptual Note)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-11",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23295783"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23295782"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23279129",
+      "url": "https://zenodo.org/records/23279129",
+      "name": "AUGMANITAI: Definition and Priority Registration of an Internalised, World-Coupled Multi-Model Mode of Thinking",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-10",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23279129"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23279128"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23218443",
+      "url": "https://zenodo.org/records/23218443",
+      "name": "Gegenstand und Reichweite von Forschungsergebnissen: Eine konzeptionelle Dacharchitektur für Mensch-KI-Arbeit und institutionelle Entscheidungen",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-07",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23218443"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23218442"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23159790",
+      "url": "https://zenodo.org/records/23159790",
+      "name": "NEOMANITAI: Research organization, programme relations and warranted transitions",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-05",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23159790"
+      },
+      "version": "0.3",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23148938"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23154193",
+      "url": "https://zenodo.org/records/23154193",
+      "name": "Meta-Sciences of Disciplinary Formation: An integrated revision",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-05",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23154193"
+      },
+      "version": "0.2",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23133027"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23151551",
+      "url": "https://zenodo.org/records/23151551",
+      "name": "Meta-Sciences: Research field proposals - a worked addendum on formation, reception and appraisal",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-05",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23151551"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23151550"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23143811",
+      "url": "https://zenodo.org/records/23143811",
+      "name": "MANITAI Methods: Action, Influence and Assessment",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23143811"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23143810"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23142518",
+      "url": "https://zenodo.org/records/23142518",
+      "name": "MANITAI Methods Companion: Tasks, Reasons and Changes in Collaborative Research",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23142518"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23142517"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23138645",
+      "url": "https://zenodo.org/records/23138645",
+      "name": "MANITAI Research Map: A Guide to Eight Open Research Editions",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23138645"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23138644"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23135535",
+      "url": "https://zenodo.org/records/23135535",
+      "name": "Concept and Perspective Review: A Methodological Companion to the MANITAI Research Programmes",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23135535"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23135534"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23134806",
+      "url": "https://zenodo.org/records/23134806",
+      "name": "Synmanitik: A Research Programme on Human-AI Co-Creation of Scientific Concepts and Hypotheses",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23134806"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23134805"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23134393",
+      "url": "https://zenodo.org/records/23134393",
+      "name": "Semanturgie: A Research Programme for the Lifecycle of Concept Systems",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23134393"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23134392"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23133634",
+      "url": "https://zenodo.org/records/23133634",
+      "name": "Geltungs-Pruefkunde: Assessing Additional Contributions in Emerging Research Programmes",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23133634"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23133633"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23133332",
+      "url": "https://zenodo.org/records/23133332",
+      "name": "Systematic Neology: Evaluating When New Terms Help in Human-AI Work",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23133332"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23133331"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23133034",
+      "url": "https://zenodo.org/records/23133034",
+      "name": "Cognitive Continuity Methodology: A Bounded Framework for Describing and Testing Continuity of Decision-Relevant Knowledge",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23133034"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23133033"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.23132929",
+      "url": "https://zenodo.org/records/23132929",
+      "name": "NEOMANITAI: A Faceted Research Framework for Human-AI Interaction",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-10-04",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.23132929"
+      },
+      "version": "0.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.23132928"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22925700",
+      "url": "https://zenodo.org/records/22925700",
+      "name": "AUGMANITAI Public Terms and Q&A Corpus (English/German)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-23",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22925700"
+      },
+      "version": "2",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22925557"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22909458",
+      "url": "https://zenodo.org/records/22909458",
+      "name": "The Entity Operating Layer: Foundations of a Recordable, Verifiable and Transferable Layer of Meaning",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-23",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22909458"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22909342"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22897795",
+      "url": "https://zenodo.org/records/22897795",
+      "name": "Priority Claim: Individualized Semantic Reference Layers for Language Models",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-22",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22897795"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22897794"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22871354",
+      "url": "https://zenodo.org/records/22871354",
+      "name": "Feeling Understood by Conversational AI: A Taxonomy and a Recognition–Disclosure Hypothesis",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-21",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22871354"
+      },
+      "version": "2026-09-21 corrected conceptual draft",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22871353"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22763843",
+      "url": "https://zenodo.org/records/22763843",
+      "name": "AUGMANITAI: Selected Public Works — Thoughts, Images, Moving Works, and Interaction",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-15",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22763843"
+      },
+      "version": "1.0.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22763842"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22257381",
+      "url": "https://zenodo.org/records/22257381",
+      "name": "The Ehstand Test: Can a Machine Faithfully Continue One Person's Thinking? Canonical Definition, Score Card, and Protocol (v1.0)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-02",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22257381"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22254128"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22229056",
+      "url": "https://zenodo.org/records/22229056",
+      "name": "AUG-WP Working Paper Series V3 (2026): Public Title and Abstract Register — 225 Working Papers on Human-AI Interaction",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-01",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22229056"
+      },
+      "version": "1.1",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22215732"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22228966",
+      "url": "https://zenodo.org/records/22228966",
+      "name": "AUGMANITAI Public Lexicon — 101 Bilingual Terms of Human-AI Interaction (Permanent Archival Snapshot of the Open Web Edition)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-09-01",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22228966"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22228965"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22179215",
+      "url": "https://zenodo.org/records/22179215",
+      "name": "AUGMANITAI — 20 Free Terms / 20 freie Begriffe (Seed Edition)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-30",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22179215"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22179214"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990206",
+      "url": "https://zenodo.org/records/21990206",
+      "name": "The Knowledge Stock as Entity: Store, Keepers, or Compound (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990206"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990205"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990204",
+      "url": "https://zenodo.org/records/21990204",
+      "name": "Fair Comparison Without Moving the Line (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990204"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990203"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990202",
+      "url": "https://zenodo.org/records/21990202",
+      "name": "Time Inside the Line: Shared History as a Standing Part (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990202"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990201"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990200",
+      "url": "https://zenodo.org/records/21990200",
+      "name": "One Line or Many: Nested Coupled Units (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990200"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990199"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990198",
+      "url": "https://zenodo.org/records/21990198",
+      "name": "Swarms and Multi-Agent Collectives: Why the Measurement Line Decides Success or Mismeasurement (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990198"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990197"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990196",
+      "url": "https://zenodo.org/records/21990196",
+      "name": "The Robot-Fleet Operator Unit: Embodied Machines as Standing Parts, Physical Contact as Independent Reply (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990196"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990195"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990194",
+      "url": "https://zenodo.org/records/21990194",
+      "name": "Drawing the Measurement Line Around a Sport-Training and Performance Team (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990194"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990193"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990192",
+      "url": "https://zenodo.org/records/21990192",
+      "name": "The Software Development Work Unit: Code as External Memory, Tests and Users as Independent Reply (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990192"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990191"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990190",
+      "url": "https://zenodo.org/records/21990190",
+      "name": "The Individual Knowledge-Work Unit: Boundary, Constituent Parts, and Failure Conditions (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990190"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990189"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21990188",
+      "url": "https://zenodo.org/records/21990188",
+      "name": "Drawing the Measurement Line (Conceptual Note, EN/DE)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990188"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990187"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21990186",
+      "url": "https://zenodo.org/records/21990186",
+      "name": "AUGMANITAI Open Lexicon, Version 1: Thirty Core Terms for Human-AI Cognitive Interaction Research",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-08-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21990186"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21990185"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21425280",
+      "url": "https://zenodo.org/records/21425280",
+      "name": "AUGMANITAI Concept Corpus — Phenomenology Core and the Periodic System of Human-AI Symbiotic Disciplines (Open Concept-Only Edition, V1)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-07-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21425280"
+      },
+      "version": "1.0.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.21425279"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.20613914",
+      "url": "https://zenodo.org/records/20613914",
+      "name": "Four practical questions for analysing your own performance when working with AI",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-06-09",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.20613914"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.20613913"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.20411955",
+      "url": "https://zenodo.org/records/20411955",
+      "name": "Operational Substrate for Personal-Scale Multi-Modal Knowledge Graphs — Open Teaser",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-05-27",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.20411955"
+      },
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.20411954"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22256965",
+      "url": "https://zenodo.org/records/22256965",
+      "name": "The Missing Semantic Layer for World Models — and the Denkraum of Bidirektionale Entitätsübergreifende Semantische Emergenz (NEOMANITAI Whitepaper 2026, v2.0, Open Republication)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-05-18",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22256965"
+      },
+      "version": "2.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22256964"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22211952",
+      "url": "https://zenodo.org/records/22211952",
+      "name": "Gedankenvererbungslehre: A Conceptual Framework and Five Proposed Dimensions (Republication of the 21 February 2026 First Edition)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-02-21",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22211952"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22211951"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22215499",
+      "url": "https://zenodo.org/records/22215499",
+      "name": "The Fifth Stage: Recursive Cognitive Externalization as the Next Stage of Human Cognitive Evolution (Republication of the 20 February 2026 Abstract)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-02-20",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22215499"
+      },
+      "version": "1.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22215498"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.22211955",
+      "url": "https://zenodo.org/records/22211955",
+      "name": "Foundational Definitions v2.0 — Three Sciences of Mechanism (Republication of the 20 February 2026 Edition)",
+      "author": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "datePublished": "2026-02-20",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22211955"
+      },
+      "version": "2.0",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.22211954"
+      }
+    }
+  ]
+}

@@ -100,7 +100,7 @@ The publisher hosts the complete practice article. The linked work retains its o
 
 How can a family keep a founder’s experience alive? Prestel & Partner selected Andreas Ehstand’s July essay on local AI for its December 2026 edition. [Ehstand’s essay, pp. 32–39](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=32) is followed by [the interview with Pierre duPont, p. 40](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=40). The [contents](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=2) list all eleven pieces. [Ben McNamara’s editorial](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=4) explains the selection.
 
-[Both issues](https://augmanitai.com/en/#pwv-picks-2026) · [Publication graph](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld)
+[Both issues](https://augmanitai.com/en/#pwv-picks-2026) · [Contributors, roles and original pages](https://augmanitai.com/en/#pwv-contents) · [Issue index in RDF](pwv-2026-12.ttl) · [Publication graph](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld)
 
 ## Private Wealth Voices: the July 2026 issue and its editorial context
 

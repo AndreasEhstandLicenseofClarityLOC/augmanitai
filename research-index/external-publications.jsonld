@@ -130,7 +130,7 @@
         }
       ],
       "description": "AI-generated metadata checked against the publicly visible publisher page on 21 September 2026. The displayed article date is 15 September 2026. This record links the author's ORCID identity to the work; it is not a publisher-supplied ORCID assertion. Publication does not imply peer review, validation, membership or publisher endorsement of the author's wider programme. No article text or images are reproduced or relicensed. The Private Wealth Voices records are an AI-generated, source-checked bibliographic transcription by the author’s catalogue, not publisher-issued metadata. Fragment identifiers in this file are local catalogue identifiers, not DOIs or external authority identifiers. The foreword discusses three separate contributions; this does not assert coauthorship, collaboration, or personal endorsement. Month precision is retained because no exact publication day was independently confirmed. Printed pages for the Ehstand essay are 10–17 in V5. Public profile sources checked on 21 September 2026 support person disambiguation; their inclusion does not imply a relationship between Ehstand and the named firms. The two business-wissen.de articles were checked on 2 October 2026; the ORCID link is author-maintained attribution, not a publisher-supplied assertion. The five articles published from 21 October through 4 November 2026 were checked against the publishers’ public pages on 5 November 2026.",
-      "dateModified": "2026-12-26",
+      "dateModified": "2027-01-01",
       "citation": [
         "https://ceritypartners.com/team/pierre-dupont/",
         "https://www.prestelandpartner.com/family-office-forum-new-york.html",
@@ -691,7 +691,14 @@
         "@id": "https://augmanitai.com/#pwv-2026-12"
       },
       "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=4",
-      "pageStart": 4
+      "pageStart": 4,
+      "pageEnd": 4,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "inLanguage": "en",
+      "description": "Ben McNamara · Head of Event Content & Editorial at Prestel and Partner (Private Wealth Voices, December 2026)."
     },
     {
       "@type": "Article",
@@ -769,7 +776,10 @@
         {
           "@id": "https://augmanitai.com/#pwv-2026-12-76"
         }
-      ]
+      ],
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#pwv-contents"
+      }
     },
     {
       "@type": "Article",
@@ -783,6 +793,20 @@
       "inLanguage": "en",
       "contributor": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-6"
+      },
+      "pageEnd": 9,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Dr. Sanjay Tolani · Principal, Tolani Family Office · adapted from his memo (Private Wealth Voices, December 2026).",
+      "genre": "Adapted family office memo",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "name": "Tolani Family Office memo",
+        "author": {
+          "@id": "https://augmanitai.com/#pwv-2026-12-contributor-6"
+        }
       }
     },
     {
@@ -802,12 +826,27 @@
       "inLanguage": "en",
       "contributor": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10"
-      }
+      },
+      "pageEnd": 17,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Creedence Dengre · Chairman, CIO & Managing Director, McKenzie Madden Family Office · interview (Private Wealth Voices, December 2026).",
+      "about": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10"
+      },
+      "genre": "Interview"
     },
     {
       "@type": "Person",
       "@id": "https://augmanitai.com/#pwv-2026-12-contributor-10",
-      "name": "Creedence Dengre"
+      "name": "Creedence Dengre",
+      "subjectOf": [
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-10"
+        }
+      ]
     },
     {
       "@type": "Article",
@@ -820,6 +859,15 @@
       },
       "inLanguage": "en",
       "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-18"
+      },
+      "pageEnd": 25,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Toot Shani · Entrepreneur, family office and venture investor (Private Wealth Voices, December 2026).",
+      "author": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-18"
       }
     },
@@ -839,6 +887,15 @@
       },
       "inLanguage": "en",
       "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-26"
+      },
+      "pageEnd": 31,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Olivia Chowdry · CEO and founder of Atlas Impact (Private Wealth Voices, December 2026).",
+      "author": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-26"
       }
     },
@@ -868,7 +925,12 @@
         "@type": "Thing",
         "name": "Family office"
       },
-      "genre": "Essay"
+      "genre": "Essay",
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Andreas Ehstand · Founder of AUGMANITAI and NEOMANITAI (Private Wealth Voices, December 2026)."
     },
     {
       "@type": "Article",
@@ -883,7 +945,16 @@
       "about": {
         "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pierre-dupont"
       },
-      "genre": "Interview"
+      "genre": "Interview",
+      "pageEnd": 43,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Pierre duPont · Eighth generation of the duPont family · interview (Private Wealth Voices, December 2026).",
+      "contributor": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#pierre-dupont"
+      }
     },
     {
       "@type": "Article",
@@ -896,6 +967,15 @@
       },
       "inLanguage": "en",
       "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-44"
+      },
+      "pageEnd": 53,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Caroline A Faulkner · FLS · writes about intuition in family offices (Private Wealth Voices, December 2026).",
+      "author": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-44"
       }
     },
@@ -916,6 +996,15 @@
       "inLanguage": "en",
       "contributor": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-54"
+      },
+      "pageEnd": 59,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Panney Wei · Tony-nominated producer and investor (Private Wealth Voices, December 2026).",
+      "author": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-54"
       }
     },
     {
@@ -935,6 +1024,15 @@
       "inLanguage": "en",
       "contributor": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-60"
+      },
+      "pageEnd": 67,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Tariq Fancy · Lecturer at Stanford GSB · former global CIO for sustainable investing at BlackRock (Private Wealth Voices, December 2026).",
+      "author": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-60"
       }
     },
     {
@@ -953,6 +1051,15 @@
       },
       "inLanguage": "en",
       "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-68"
+      },
+      "pageEnd": 75,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Liz Verwilghen Stolzenbach · Principal, Stolzenbach AG (Private Wealth Voices, December 2026).",
+      "author": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-68"
       }
     },
@@ -974,12 +1081,116 @@
       "about": {
         "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76"
       },
-      "genre": "Interview"
+      "genre": "Interview",
+      "pageEnd": 83,
+      "datePublished": "2026-12",
+      "publisher": {
+        "@id": "https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld#prestel-and-partner"
+      },
+      "description": "Sahil Nandwani · Principal and CEO of Calafia Group · interview (Private Wealth Voices, December 2026).",
+      "contributor": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76"
+      }
     },
     {
       "@type": "Person",
       "@id": "https://augmanitai.com/#pwv-2026-12-contributor-76",
-      "name": "Sahil Nandwani"
+      "name": "Sahil Nandwani",
+      "subjectOf": [
+        {
+          "@id": "https://augmanitai.com/#pwv-2026-12-76"
+        }
+      ]
+    },
+    {
+      "@id": "https://augmanitai.com/#pwv-contents",
+      "@type": "ItemList",
+      "name": "Private Wealth Voices · 2026 Editor’s Picks",
+      "url": "https://augmanitai.com/#pwv-contents",
+      "numberOfItems": 11,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "mainEntityOfPage": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-02"
+      },
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-6"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-10"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-18"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-26"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-32"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-40"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-44"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-54"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-60"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-68"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@id": "https://augmanitai.com/#pwv-2026-12-76"
+          }
+        }
+      ]
     }
   ]
 }

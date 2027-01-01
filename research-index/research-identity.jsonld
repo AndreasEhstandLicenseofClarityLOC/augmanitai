@@ -179,7 +179,10 @@
       "about": {
         "@type": "Thing",
         "name": "Family office"
-      }
+      },
+      "datePublished": "2026-12",
+      "genre": "Essay",
+      "description": "Andreas Ehstand · Founder of AUGMANITAI and NEOMANITAI (Private Wealth Voices, December 2026)."
     },
     {
       "@type": "Article",
@@ -197,7 +200,10 @@
         {
           "@id": "https://augmanitai.com/#pwv-2026-12-32"
         }
-      ]
+      ],
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#pwv-contents"
+      }
     },
     {
       "@type": "SocialMediaPosting",
@@ -254,6 +260,17 @@
         "@id": "https://augmanitai.com/#family-office-forum-zurich-2026"
       },
       "url": "https://augmanitai.com/zuerich-2026/"
+    },
+    {
+      "@id": "https://augmanitai.com/#pwv-contents",
+      "@type": "ItemList",
+      "name": "Private Wealth Voices · 2026 Editor’s Picks",
+      "url": "https://augmanitai.com/#pwv-contents",
+      "numberOfItems": 11,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "mainEntityOfPage": {
+        "@id": "https://augmanitai.com/#pwv-2026-12-02"
+      }
     }
   ]
 }

@@ -144,6 +144,9 @@
         },
         {
           "@id": "https://augmanitai.com/#pwv-2026-12-32"
+        },
+        {
+          "@id": "https://augmanitai.com/#the-second-measurement-2026"
         }
       ],
       "encoding": {
@@ -450,7 +453,8 @@
         },
         "https://www.linkedin.com/posts/prestel-%26-partner_privatewealthvoices-familyoffice-artificialintelligence-activity-7493275580612878336-SI-3"
       ],
-      "description": "Author-written context on Medium, prepared with AI assistance. Updated with corrected printed pages, links to the publisher and catalogue, and an explicit distinction between a conceptual proposal and demonstrated preservation of judgment. This is separate from the magazine essay and does not constitute a second external editorial publication."
+      "description": "Author-written context on Medium, prepared with AI assistance. Updated with corrected printed pages, links to the publisher and catalogue, and an explicit distinction between a conceptual proposal and demonstrated preservation of judgment. This is separate from the magazine essay and does not constitute a second external editorial publication.",
+      "sameAs": "https://medium.com/p/713c700171d0"
     },
     {
       "@type": "Article",
@@ -1190,6 +1194,53 @@
             "@id": "https://augmanitai.com/#pwv-2026-12-76"
           }
         }
+      ]
+    },
+    {
+      "@id": "https://augmanitai.com/#family-office-magazine",
+      "@type": "Periodical",
+      "name": "Family Office Magazine",
+      "url": "https://www.familyofficemag.com/magazine.html",
+      "inLanguage": "en"
+    },
+    {
+      "@id": "https://augmanitai.com/#family-office-magazine-autumn-2026",
+      "@type": "PublicationIssue",
+      "name": "Family Office Magazine · Autumn 2026",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#family-office-magazine"
+      },
+      "url": "https://8a5e4fa0-b09c-4599-86d6-611e8577948a.usrfiles.com/ugd/cf7a10_fd07f258f09244649604df069312211c.pdf",
+      "hasPart": [
+        {
+          "@id": "https://augmanitai.com/#the-second-measurement-2026"
+        }
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@id": "https://augmanitai.com/#the-second-measurement-2026",
+      "@type": "Article",
+      "name": "The Second Measurement",
+      "headline": "The Second Measurement",
+      "genre": "Opinion",
+      "datePublished": "2026",
+      "author": {
+        "@id": "https://orcid.org/0009-0006-3773-7796"
+      },
+      "inLanguage": "en",
+      "pageStart": 109,
+      "url": "https://8a5e4fa0-b09c-4599-86d6-611e8577948a.usrfiles.com/ugd/cf7a10_fd07f258f09244649604df069312211c.pdf#page=59",
+      "isPartOf": {
+        "@id": "https://augmanitai.com/#family-office-magazine-autumn-2026"
+      },
+      "description": "When AI speeds up an investment memo, can the analyst still explain the reasoning and spot a mistake?",
+      "keywords": [
+        "Family offices",
+        "AI and professional skills",
+        "Investment analysis",
+        "Human oversight"
       ]
     }
   ]
